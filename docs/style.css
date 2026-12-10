@@ -25,7 +25,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--sand); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+body { display: flex; flex-direction: column; min-height: 100vh; margin: 0; background: var(--sand); color: var(--ink); font-family: var(--sans); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.1; letter-spacing: -.01em; margin: 0 0 .5em; font-variation-settings: "SOFT" 100, "WONK" 1; }
@@ -188,6 +188,7 @@ p { margin: 0 0 1em; }
 .socials a:hover { background: var(--aqua-soft); }
 
 /* Footer */
+main { flex: 1 0 auto; }
 .site-footer { position: relative; background: var(--jungle); color: #cfe5de; padding: 0 0 44px; font-size: .92rem; margin-top: 130px; }
 .site-footer > .wave-top { color: var(--jungle); transform: translateY(-43px); position: absolute; left: 0; top: 0; }
 .footer-palms { position: absolute; right: 4%; top: -112px; display: flex; align-items: flex-end; pointer-events: none; }
