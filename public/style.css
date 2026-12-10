@@ -217,8 +217,12 @@ main { flex: 1 0 auto; }
   .site-header nav { gap: 2px; }
   .site-header nav a { padding: .4em .62em; font-size: .84rem; }
   .hero { padding: 48px 0 72px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 52px; }
-  .portrait { max-width: 260px; margin: 30px auto 0; }
+  /* Mobile: eyebrow, then headshot, then headline/lede/buttons */
+  .hero-grid { display: flex; flex-direction: column; gap: 0; }
+  .hero-text { display: contents; }
+  .hero-text > * { order: 3; position: relative; z-index: 2; }
+  .hero-text > .eyebrow { order: 1; }
+  .portrait { order: 2; max-width: 260px; margin: 34px auto 48px; }
   .p-sun { width: 48%; height: 48%; left: 66%; top: -14%; }
   .pair-grid, .clip-grid, .beat-grid, .two-col { grid-template-columns: 1fr; }
   .about-tree { width: 180px; height: 150px; }
