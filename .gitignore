@@ -1,0 +1,8 @@
+.env
+.env.local
+*.pem
+*.key
+node_modules/
+vendor/
+__pycache__/
+*.log
